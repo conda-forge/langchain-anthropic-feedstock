@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: langchain-anthropic
-  version: "1.7.13"
+  version: "1.8.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/langchain_anthropic-${{ version }}.tar.gz
-  sha256: c0d243b46ba5ff1c8db5b013752aaf213d003322b7e0fd2d3db829f2da8dd802
+  sha256: 955952d780e2c7ac9a461fd622f0febc5711c55ccdf14c04b0fa1e1424dae186
 
 build:
   number: 0
