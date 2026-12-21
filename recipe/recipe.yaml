@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: langchain-anthropic
-  version: "1.9.1"
+  version: "1.9.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/langchain_anthropic-${{ version }}.tar.gz
-  sha256: ca04bf4c97425cff45474333fc045811dd523f077e1b3a28e9125e1079def098
+  sha256: d682d1bccb09e42d8fe3e13ff0eb0b92fc8c36066efa9ce881a526c9990200a0
 
 build:
   number: 0
@@ -25,7 +25,7 @@ requirements:
   run:
     - pydantic >=2.7.4
     - python >=${{ python_min }},<4.0
-    - langchain-core >=1.8.4,<2.0.0
+    - langchain-core >=1.9.4,<2.0.0
     - anthropic >=0.120.0
 tests:
   - python:
